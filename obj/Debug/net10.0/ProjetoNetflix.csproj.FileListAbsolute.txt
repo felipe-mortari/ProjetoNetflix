@@ -1,0 +1,14 @@
+C:\Users\felik\Documents\Projetos\workplace\ProjetoNetflix\bin\Debug\net10.0\ProjetoNetflix.exe
+C:\Users\felik\Documents\Projetos\workplace\ProjetoNetflix\bin\Debug\net10.0\ProjetoNetflix.deps.json
+C:\Users\felik\Documents\Projetos\workplace\ProjetoNetflix\bin\Debug\net10.0\ProjetoNetflix.runtimeconfig.json
+C:\Users\felik\Documents\Projetos\workplace\ProjetoNetflix\bin\Debug\net10.0\ProjetoNetflix.dll
+C:\Users\felik\Documents\Projetos\workplace\ProjetoNetflix\bin\Debug\net10.0\ProjetoNetflix.pdb
+C:\Users\felik\Documents\Projetos\workplace\ProjetoNetflix\obj\Debug\net10.0\ProjetoNetflix.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\felik\Documents\Projetos\workplace\ProjetoNetflix\obj\Debug\net10.0\ProjetoNetflix.AssemblyInfoInputs.cache
+C:\Users\felik\Documents\Projetos\workplace\ProjetoNetflix\obj\Debug\net10.0\ProjetoNetflix.AssemblyInfo.cs
+C:\Users\felik\Documents\Projetos\workplace\ProjetoNetflix\obj\Debug\net10.0\ProjetoNetflix.csproj.CoreCompileInputs.cache
+C:\Users\felik\Documents\Projetos\workplace\ProjetoNetflix\obj\Debug\net10.0\ProjetoNetflix.dll
+C:\Users\felik\Documents\Projetos\workplace\ProjetoNetflix\obj\Debug\net10.0\refint\ProjetoNetflix.dll
+C:\Users\felik\Documents\Projetos\workplace\ProjetoNetflix\obj\Debug\net10.0\ProjetoNetflix.pdb
+C:\Users\felik\Documents\Projetos\workplace\ProjetoNetflix\obj\Debug\net10.0\ProjetoNetflix.genruntimeconfig.cache
+C:\Users\felik\Documents\Projetos\workplace\ProjetoNetflix\obj\Debug\net10.0\ref\ProjetoNetflix.dll
